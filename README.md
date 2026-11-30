@@ -1,37 +1,11 @@
-<div align="center">
-  <strong>φ</strong>
-  <h1>Élida Dutra Portfolio</h1>
-  <p><em>Personal portfolio website</em></p>
-  <p>
-    <a href="https://github.com/elidadutra187/elidadutra187.github.io">Repository</a> ·
-    <a href="https://github.com/elidadutra187">GitHub Profile</a>
-  </p>
-</div>
+# Élida Dutra — professional portfolio
 
+Static Portuguese/English GitHub Pages site linking verified public engineering
+work, the independent ELUNA Lab showcase and academic research. No analytics,
+database, model call or package installation is required.
 
-## Positioning
-
-This repository is part of the `φ` portfolio by [Élida Dutra](https://github.com/elidadutra187), focused on practical systems for e-commerce, automation, analytics, content generation and growth operations.
-
-**Repository:** [elidadutra187/elidadutra187.github.io](https://github.com/elidadutra187/elidadutra187.github.io)  
-**GitHub:** [https://github.com/elidadutra187](https://github.com/elidadutra187)  
-**Purpose:** Personal portfolio website
-
-
-## Overview
-
-Personal portfolio website
-
-This README provides a clear entry point for the project, its purpose and the owner profile.
-
-## Links
-
-- GitHub profile: [https://github.com/elidadutra187](https://github.com/elidadutra187)
-- Repository: [https://github.com/elidadutra187/elidadutra187.github.io](https://github.com/elidadutra187/elidadutra187.github.io)
-
-<div align="center">
-  <strong>φ</strong>
-  <br />
-  <sub>Built and maintained by <a href="https://github.com/elidadutra187">Élida Dutra</a>.</sub>
-</div>
-
+Serve locally: `python -m http.server 8000 --bind 127.0.0.1`.
+Open `/` and `/index.en.html`. Check both desktop and narrow-screen navigation.
+Commercial code, merchant records, internal infrastructure and billing rules
+are intentionally outside this public site. Product-level status is documented
+in the showcase with official source links and a checked date.
